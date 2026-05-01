@@ -1,0 +1,28 @@
+# ====== 后端 (Java / Spring Boot) ======
+backend/target/
+backend/*.log
+backend/.idea/
+backend/*.iml
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+backend/.project
+backend/.classpath
+backend/.settings
+backend/bin/
+
+# 忽略 application.yml 中的敏感信息（可选）
+backend/src/main/resources/application-dev.yml
+
+# ====== 前端 (Vue / React) ======
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+frontend/*.log
+
+# ====== 通用 ======
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

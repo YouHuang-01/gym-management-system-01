@@ -1,0 +1,33 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/gym_management_system?useSSL=false&serverTimezone=UTC
+    username: root
+    password: ${DB_PASSWORD}
+    driver-class_name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 3000ms
+      lettuce:
+        pool:
+          max-active: 8
+          max-idle: 8
+          min-idle: 0
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+  type-aliases-package: com.gym.pojo
+
+#DeepSeek 聊天接口配置(用于 api/cheat/query 调用)
+deepseek:
+  api:
+    key: "adwdasDdawdasd1235cvbad"    #仅用于演示，非正确key，想使用请前往deepseek官网购买
+    url: "https://api.deepseek.com/v1/chat/completions"
+  model: "deepseek-chat"
